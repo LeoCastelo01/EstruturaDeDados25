@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\JaggedArrays\\JaggedArrays.csproj": {}
+    "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\GITH\\JaggedArrays\\JaggedArrays.csproj": {}
   },
   "projects": {
-    "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\JaggedArrays\\JaggedArrays.csproj": {
+    "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\GITH\\JaggedArrays\\JaggedArrays.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\JaggedArrays\\JaggedArrays.csproj",
+        "projectUniqueName": "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\GITH\\JaggedArrays\\JaggedArrays.csproj",
         "projectName": "JaggedArrays",
-        "projectPath": "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\JaggedArrays\\JaggedArrays.csproj",
+        "projectPath": "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\GITH\\JaggedArrays\\JaggedArrays.csproj",
         "packagesPath": "C:\\Users\\moran\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\JaggedArrays\\obj\\",
+        "outputPath": "C:\\Users\\moran\\OneDrive\\Desktop\\Estrutura de dados 2025\\Atividades\\GITH\\JaggedArrays\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\moran\\AppData\\Roaming\\NuGet\\NuGet.Config"
